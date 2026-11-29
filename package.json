@@ -1,0 +1,38 @@
+{
+  "name": "srng-hostel",
+  "version": "1.0.0",
+  "description": "SRNG Sampannappa Boys Hostel institutional website",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vikas-N-2006/SRNGS-Hostel.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Vikas-N-2006/SRNGS-Hostel/issues"
+  },
+  "homepage": "https://github.com/Vikas-N-2006/SRNGS-Hostel#readme",
+  "dependencies": {
+    "lucide-react": "^1.84.0",
+    "motion": "^14.14.0",
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3"
+  },
+  "private": true
+}

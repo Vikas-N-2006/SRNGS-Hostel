@@ -1,0 +1,2 @@
+import type {MetadataRoute} from 'next';
+export default function sitemap():MetadataRoute.Sitemap{const origin=process.env.VERCEL_URL?`https://${process.env.VERCEL_URL}`:'http://localhost:3000';return ['/','/about','/life-at-hostel','/events','/community','/support','/contact','/privacy'].map(path=>({url:`${origin}${path}`,lastModified:new Date(),changeFrequency:'monthly',priority:path==='/'?1:.7}))}
